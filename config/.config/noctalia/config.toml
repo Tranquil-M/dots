@@ -111,7 +111,7 @@ cross_axis_padding = 2
 enabled = true
 icon_size = 35
 item_spacing = 4
-launcher_position = "end"
+launcher_position = "none"
 main_axis_padding = 15
 position = "right"
 radius = 0
@@ -553,6 +553,10 @@ time_format = "{:%I:%M}"
         enabled = true
         label = "Reboot to UEFI"
         variant = "primary"
+
+    [shell.window_switcher]
+    mru = true
+    style = "compact"
 
 [theme]
 builtin = "Ayu"
