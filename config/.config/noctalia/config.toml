@@ -7,62 +7,32 @@ notification_sound = "/home/beepew/.config/noctalia/notification.mp3"
 order = [ "default" ]
 
     [bar.default]
-    background_opacity = 0.79999998211860657
+    background_opacity = 0.6999999843537807
+    border = "primary"
+    border_width = 1.0
     capsule = false
-    capsule_radius = 50
-    capsule_thickness = 0.69999998807907104
-    center = [ "group:g2", "group:g3" ]
+    capsule_group = []
+    capsule_radius = 0
+    capsule_thickness = 0.699999988079071
+    center = [ "clock" ]
     concave_edge_corners = true
     contact_shadow = true
-    end = [ "cat", "audio_visualizer", "media", "weather", "group:g1" ]
-    margin_ends = 0
-    padding = 10
-    position = "left"
-    radius = 15
-    radius_bottom_left = 15
-    radius_bottom_right = 15
-    radius_top_left = 15
-    radius_top_right = 15
-    scale = 0.95000000670552254
-    start = [ "launcher", "workspaces", "tray" ]
+    end = [ "tray", "widget_3", "battery", "brightness", "bluetooth", "network", "volume", "session" ]
+    margin_edge = 15
+    margin_ends = "25%"
+    padding = 20
+    position = "top"
+    radius = 0
+    radius_bottom_left = 0
+    radius_bottom_right = 0
+    radius_top_left = 0
+    radius_top_right = 0
+    reserve_space = false
+    scale = 1.0000000074505806
+    smart_auto_hide = true
+    start = [ "workspaces", "cat_2", "media" ]
     thickness = 45
     widget_spacing = 10
-
-        [[bar.default.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border_width = 1.0
-        enabled = true
-        fill = "surface_container"
-        id = "g1"
-        members = [ "notifications", "widget_2", "network", "battery", "volume", "session" ]
-        opacity = 0.80000001192092896
-        padding = 8.0
-        radius = 50.0
-
-        [[bar.default.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border_width = 1.0
-        enabled = true
-        fill = "surface_container"
-        id = "g2"
-        members = [ "custom_button_2", "clock" ]
-        opacity = 1.0
-        padding = 6.0
-        radius = 50.0
-
-        [[bar.default.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border_width = 1.0
-        enabled = true
-        fill = "surface_container"
-        id = "g3"
-        members = [ "custom_button_3", "date" ]
-        opacity = 1.0
-        padding = 6.0
-        radius = 50.0
 
 [calendar]
 enabled = true
@@ -72,8 +42,8 @@ enabled = true
     type = "google"
 
 [control_center]
-sidebar = "full"
-sidebar_section = "full"
+sidebar = "compact"
+sidebar_section = "compact"
 width = 800
 
     [[control_center.shortcuts]]
@@ -136,7 +106,7 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
 
 [dock]
 active_monitor_only = false
-background_opacity = 0.79999998211860657
+background_opacity = 0.7999999821186066
 cross_axis_padding = 2
 enabled = true
 icon_size = 35
@@ -144,6 +114,11 @@ item_spacing = 4
 launcher_position = "end"
 main_axis_padding = 15
 position = "right"
+radius = 0
+radius_bottom_left = 0
+radius_bottom_right = 0
+radius_top_left = 0
+radius_top_right = 0
 reserve_space = false
 show_dots = true
 smart_auto_hide = true
@@ -181,9 +156,9 @@ pre_action_fade_seconds = 5
 auto_locate = true
 
 [lockscreen]
-blur_intensity = 0.79999998211860657
+blur_intensity = 0.7999999821186066
 blurred_desktop = true
-tint_intensity = 0.53999998793005943
+tint_intensity = 0.5399999879300594
 transition = []
 
 [lockscreen_widgets]
@@ -194,7 +169,12 @@ widget_order = [
     "lockscreen-login-box@HDMI-A-1",
     "lockscreen-login-box@eDP-1",
     "lockscreen-widget-0000000000000001",
-    "lockscreen-widget-0000000000000002"
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-widget-0000000000000004",
+    "lockscreen-login-box@Virtual-1",
+    "lockscreen-login-box@HEADLESS-1",
+    "lockscreen-login-box@FALLBACK"
 ]
 
     [lockscreen_widgets.grid]
@@ -225,6 +205,36 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "FALLBACK"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -234,9 +244,9 @@ widget_order = [
     box_height = 196.0
     box_width = 810.0
     cx = 960.0
-    cy = 1018.0
+    cy = 916.199951171875
     output = "HDMI-A-1"
-    placement_height = 1200.0
+    placement_height = 1080.0
     placement_width = 1920.0
     rotation = 0.0
     type = "login_box"
@@ -253,6 +263,65 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HEADLESS-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 480.0
+    cy = 397.7778015136719
+    output = "HEADLESS-1"
+    placement_height = 600.0
+    placement_width = 960.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HEADLESS-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@Virtual-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 480.0
+    cy = 397.7778015136719
+    output = "Virtual-1"
+    placement_height = 600.0
+    placement_width = 960.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@Virtual-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -281,6 +350,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -350,8 +420,9 @@ widget_order = [
 enabled = true
 
 [notification]
-background_opacity = 0.79999998211860657
+background_opacity = 0.7999999821186066
 border = false
+layer = "overlay"
 max_visible = 5
 offset_y = 10
 
@@ -372,7 +443,7 @@ video_directory = "/home/beepew/Pictures/Wallpapers/Animated"
 copy_to_wallpaper_dir = true
 
 [plugins]
-enabled = [ "thepunkoff/pomodoro", "aristides/udiskie", "noctalia/mpvpaper", "noctalia/bongocat", "rsmendes/quick-alarm" ]
+enabled = [ "thepunkoff/pomodoro", "aristides/udiskie", "noctalia/bongocat", "tadomika_ari/w-engine" ]
 
     [[plugins.source]]
     kind = "git"
@@ -388,7 +459,8 @@ enabled = [ "thepunkoff/pomodoro", "aristides/udiskie", "noctalia/mpvpaper", "no
 avatar_path = "/home/beepew/.pfp.jpg"
 button_borders = false
 card_borders = false
-corner_radius_scale = 1.0000000149011612
+circular_avatar = false
+corner_radius_scale = 0.0
 font_family = "Noto Sans"
 input_borders = false
 panel_anchor_bar = "default"
@@ -399,32 +471,42 @@ screen_time_enabled = true
 time_format = "{:%I:%M}"
 
     [shell.launcher]
+    app_grid = true
+    auto_paste = "off"
     categories = false
-    layout = "simple"
+    category_icons_only = true
+    ignore_mouse = true
+    layout = "full"
+    search_position = "top"
+    show_app_actions = true
+    width = 560
 
     [shell.panel]
-    borders = false
+    border_color = "primary"
+    borders = true
     clipboard_placement = "floating"
-    clipboard_position = "center_left"
+    clipboard_position = "center"
     control_center_placement = "floating"
-    control_center_position = "bottom_right"
+    control_center_position = "center"
     floating_offset = 0
     launcher_placement = "floating"
-    launcher_position = "bottom_right"
+    launcher_position = "center"
     list_item_background = true
     open_near_click_clipboard = false
     open_near_click_control_center = true
     open_near_click_launcher = true
     open_near_click_wallpaper = true
-    polkit_placement = "attached"
+    polkit_placement = "floating"
     session_placement = "floating"
     session_position = "center"
-    transparency_mode = "soft"
+    transparency_mode = "solid"
     wallpaper_placement = "floating"
-    wallpaper_position = "top_left"
+    wallpaper_position = "center"
+    wallpaper_show_names = false
 
     [shell.screen_corners]
     enabled = true
+    size = 1
 
     [shell.session]
     grid = true
@@ -476,13 +558,13 @@ time_format = "{:%I:%M}"
 builtin = "Ayu"
 community_palette = "Paradise"
 mode = "dark"
-pure_black_dark = false
+pure_black_dark = true
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty", "qt" ]
-    community_ids = [ "pywalfox", "gimp", "prismlauncher", "steam", "obs", "bat", "lazygit" ]
+    community_ids = [ "pywalfox", "gimp", "prismlauncher", "fastfetch", "obs", "bat", "lazygit" ]
 
         [theme.templates.user.btop]
         input_path = "~/.config/noctalia/templates/btop.theme"
@@ -518,19 +600,20 @@ wallpaper_scheme = "m3-content"
 
 [wallpaper]
 directory = "/home/beepew/Pictures/Wallpapers"
+favorite = []
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/beepew/Pictures/Wallpapers/Cat/Kittyboard.png"
+    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
 
     [wallpaper.last]
-    path = "/home/beepew/Pictures/Wallpapers/Cat/Kittyboard.png"
+    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/beepew/.local/share/Steam/steamapps/workshop/content/431960/3356432625/preview.gif"
+    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/beepew/.local/share/Steam/steamapps/workshop/content/431960/3356432625/preview.gif"
+    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/beepew/Pictures/Wallpapers/Cat/Kittyboard.png"
@@ -541,21 +624,27 @@ interactive = false
 mirrored = false
 show_when_idle = true
 
+[widget.battery]
+show_label = false
+
 [widget.cat]
 audio_spectrum = true
 capsule = true
-capsule_opacity = 0.80000000000000004
+capsule_opacity = 0.8
 capsule_padding = 8
 interactive = false
 tappy_mode = true
 type = "noctalia/bongocat:cat"
 use_mpris_filter = true
 
+[widget.cat_2]
+type = "noctalia/bongocat:cat"
+
 [widget.clock]
-capsule = true
-capsule_opacity = 0.80000000000000004
+capsule = false
+capsule_opacity = 0.8
 capsule_padding = 8
-format = "{:%I %M}"
+format = "{:%I:%M %P}"
 
 [widget.custom_button_2]
 color = "primary"
@@ -571,18 +660,18 @@ type = "custom_button"
 
 [widget.date]
 capsule = true
-capsule_opacity = 0.80000000000000004
+capsule_opacity = 0.8
 capsule_padding = 8
 format = "{:%m %d}"
 
 [widget.launcher]
 capsule = true
-capsule_opacity = 0.80000000000000004
+capsule_opacity = 0.8
 capsule_padding = 8
 
 [widget.media]
-capsule = true
-capsule_opacity = 0.80000000000000004
+capsule = false
+capsule_opacity = 0.8
 capsule_padding = 8
 
 [widget.network]
@@ -593,18 +682,18 @@ color = "primary"
 
 [widget.taskbar]
 anchor = true
-icon_scale = 1.3500000000000001
+icon_scale = 1.35
 item_spacing = 10
 show_all_outputs = true
 show_window_title = false
 
 [widget.tray]
-drawer = false
+drawer = true
 match_adjacent_spacing = true
 
 [widget.weather]
 capsule = true
-capsule_opacity = 0.80000000000000004
+capsule_opacity = 0.8
 capsule_padding = 8
 
 [widget.widget]
@@ -613,13 +702,18 @@ type = "thepunkoff/pomodoro:widget"
 [widget.widget_2]
 type = "thepunkoff/pomodoro:widget"
 
+[widget.widget_3]
+type = "thepunkoff/pomodoro:widget"
+
 [widget.workspaces]
-capsule = true
-capsule_opacity = 0.80000000000000004
+capsule = false
+capsule_opacity = 0.8
 capsule_padding = 8
+capsule_radius = 50
 focused_output_only = true
 label_source = "name"
 pill_scale = 0.75
-scale = 1.5
+scale = 1.0
 show_labels = false
+show_tooltip = false
 style = "regular"
