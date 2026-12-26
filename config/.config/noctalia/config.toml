@@ -7,7 +7,7 @@ notification_sound = "/home/beepew/.config/noctalia/notification.mp3"
 order = [ "default" ]
 
     [bar.default]
-    background_opacity = 0.6999999843537807
+    background_opacity = 0.9999999776482582
     border = "primary"
     border_width = 1.0
     capsule = false
@@ -420,8 +420,9 @@ widget_order = [
 enabled = true
 
 [notification]
-background_opacity = 0.7999999821186066
-border = false
+background_opacity = 0.9999999776482582
+border = true
+border_color = "primary"
 layer = "overlay"
 max_visible = 5
 offset_y = 10
@@ -608,16 +609,16 @@ favorite = []
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
+    path = "/home/beepew/Pictures/Wallpapers/Blue/Whirl Of Clouds.png"
 
     [wallpaper.last]
-    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
+    path = "/home/beepew/Pictures/Wallpapers/Blue/Whirl Of Clouds.png"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
+    path = "/home/beepew/Pictures/Wallpapers/Blue/Whirl Of Clouds.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/beepew/Pictures/Wallpapers/Windows/Foggy Window.webp"
+    path = "/home/beepew/Pictures/Wallpapers/Blue/Whirl Of Clouds.png"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/beepew/Pictures/Wallpapers/Cat/Kittyboard.png"
