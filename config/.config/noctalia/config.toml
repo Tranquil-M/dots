@@ -569,7 +569,7 @@ wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty", "qt" ]
-    community_ids = [ "pywalfox", "gimp", "prismlauncher", "fastfetch", "obs", "bat", "lazygit" ]
+    community_ids = [ "pywalfox", "discord", "gimp", "prismlauncher", "steam", "fastfetch", "obs", "bat", "lazygit" ]
 
         [theme.templates.user.btop]
         input_path = "~/.config/noctalia/templates/btop.theme"
