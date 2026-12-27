@@ -30,7 +30,7 @@ order = [ "default" ]
     reserve_space = false
     scale = 1.0000000074505806
     smart_auto_hide = true
-    start = [ "workspaces", "cat_2", "media" ]
+    start = [ "workspaces", "media" ]
     thickness = 45
     widget_spacing = 10
 
@@ -106,14 +106,15 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
 
 [dock]
 active_monitor_only = false
-background_opacity = 0.7999999821186066
+background_opacity = 0.9999999776482582
 cross_axis_padding = 2
 enabled = true
 icon_size = 35
 item_spacing = 4
-launcher_position = "none"
+launcher_custom_image = "/home/beepew/.pfp.jpg"
+launcher_position = "start"
 main_axis_padding = 15
-position = "right"
+position = "bottom"
 radius = 0
 radius_bottom_left = 0
 radius_bottom_right = 0
